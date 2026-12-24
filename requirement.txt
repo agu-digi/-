@@ -1,5 +1,5 @@
 streamlit
+numpy
+pandas
 pandas
 openpyxl
-plotly
-numpy
